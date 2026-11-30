@@ -1,0 +1,9 @@
+# Personal media and builds must never be committed
+src/images/*
+!src/images/README.md
+src/audio/*
+!src/audio/README.md
+song*.mp3
+*.opus
+dist/
+node_modules/

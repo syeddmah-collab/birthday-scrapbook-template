@@ -1,0 +1,10 @@
+{
+  "name": "birthday-scrapbook-template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A password-locked, single-file birthday scrapbook website",
+  "scripts": {
+    "build": "node build/build.mjs src/index.src.html ${SONG:-none} dist/index.html"
+  },
+  "license": "MIT"
+}
